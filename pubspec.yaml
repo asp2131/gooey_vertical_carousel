@@ -1,0 +1,21 @@
+name: gooey_vertical_carousel
+description: >
+  A vertically-swipeable gooey blob carousel for Flutter 3+.
+  Forked from davidsdearaujo/gooey_carousel (gskinner team concept),
+  rebuilt for Dart 3 with vertical swipe, external controller, and
+  configurable blob animation.
+version: 1.0.0
+homepage: https://github.com/your-org/gooey_vertical_carousel
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
